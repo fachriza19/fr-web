@@ -11,10 +11,11 @@ export function Activity({ days, github, lang }: { days: Day[]; github: string; 
   const date = new Intl.DateTimeFormat(locale, { dateStyle: "medium", timeZone: "UTC" });
   const month = new Intl.DateTimeFormat(locale, { month: "short", year: "numeric", timeZone: "UTC" });
   const count = (n: number) => `${n} ${en ? (n === 1 ? "contribution" : "contributions") : "kontribusi"}`;
-  // Node and browsers use different spaces around the date separator.
-  const period = days.length
-    ? month.formatRange(new Date(days[0].date), new Date(days[days.length - 1].date)).replace(/\s*–\s*/g, "–")
-    : "";
+  // Build the range ourselves; Intl.formatRange output differs between Node and browsers and breaks hydration.
+  const monthShort = new Intl.DateTimeFormat(locale, { month: "short", timeZone: "UTC" });
+  const start = days[0] ? new Date(days[0].date) : undefined;
+  const end = days.length ? new Date(days[days.length - 1].date) : undefined;
+  const period = start && end ? (monthShort.format(start) === monthShort.format(end) ? month.format(start) : `${monthShort.format(start)} – ${month.format(end)}`) : "";
   return (
     <section className="flex items-center justify-between gap-3">
       <div className="space-y-1">
