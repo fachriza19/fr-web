@@ -7,6 +7,7 @@ export const profile = {
     en: "I’m building SaaS products at Mekari and exploring backend development with Ruby on Rails, Redis, Elasticsearch, and background workers. I’m also experimenting with AI-assisted development workflows.",
     id: "Saya sedang mengembangkan produk SaaS di Mekari dan mendalami backend dengan Ruby on Rails, Redis, Elasticsearch, dan background worker. Saya juga mencoba berbagai cara menggunakan AI dalam proses pengembangan perangkat lunak.",
   },
+  // portrait: "/Minimalist-charcoal-line-art-eyeglasses.png",
   portrait: "/portrait.svg",
   email: "fachrizaa19@gmail.com",
   github: "fachriza19",
