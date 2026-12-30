@@ -3,9 +3,10 @@ type Translation = Record<Language, string>;
 
 export const profile = {
   name: "Fachriza Ramanda",
+  role: "Full-Stack Software Engineer",
   currently: {
-    en: "I’m building SaaS products at Mekari and exploring backend development with Ruby on Rails, Redis, Elasticsearch, and background workers. I’m also experimenting with AI-assisted development workflows.",
-    id: "Saya sedang mengembangkan produk SaaS di Mekari dan mendalami backend dengan Ruby on Rails, Redis, Elasticsearch, dan background worker. Saya juga mencoba berbagai cara menggunakan AI dalam proses pengembangan perangkat lunak.",
+    en: "I’m working on frontend performance and real-time features at Mekari. On the backend, I’m exploring search and background jobs with Ruby on Rails, Redis, and Elasticsearch.",
+    id: "Di Mekari, saya sedang meningkatkan performa frontend dan mengembangkan fitur real-time. Di sisi backend, saya mendalami fitur pencarian dan pemrosesan tugas di latar belakang dengan Ruby on Rails, Redis, dan Elasticsearch.",
   },
   // portrait: "/Minimalist-charcoal-line-art-eyeglasses.png",
   portrait: "/portrait.svg",
@@ -19,7 +20,7 @@ export const profile = {
 };
 
 export const experience = [
-  { name: "Mekari", logo: "mekari.png", url: "https://mekari.com", role: "Software Engineer, Frontend", start: 2021, end: null },
+  { name: "Mekari", logo: "mekari.png", url: "https://mekari.com", role: profile.role, start: 2021, end: null },
   { name: "Lenna.ai", logo: "lenna.png", url: "https://lenna.ai", role: "Full Stack Engineer", start: 2019, end: 2021 },
 ];
 

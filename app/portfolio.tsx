@@ -106,7 +106,7 @@ export function Portfolio({ days, year }: { days: Day[]; year: number }) {
             <div>
               <h1>{profile.name}</h1>
               <p className="mt-0.5 text-sm text-muted">
-                Software Engineer<span className="hidden sm:inline"> · </span>
+                {profile.role}<span className="hidden sm:inline"> · </span>
                 <span className="block sm:inline">Jakarta, Indonesia</span>
               </p>
             </div>
@@ -118,11 +118,13 @@ export function Portfolio({ days, year }: { days: Day[]; year: number }) {
           </div>
           <div className="bio mt-7 space-y-4">
             {en ? <>
-              <p>I’m a software engineer at <Company index={0} />, building web apps for businesses across Indonesia. I focus on frontend performance and real-time features.</p>
-              <p>I started out as a full-stack engineer at <Company index={1} />. Outside work, I build small projects to try out new ideas.</p>
+              <p>I’m a full-stack software engineer at <Company index={0} />. Since 2019, I’ve been turning complex business processes into web apps that are easy to use.</p>
+              <p>I help teams across Indonesia get the information they need faster by reducing page load times and building real-time features that show changes without a page refresh.</p>
+              <p>I’m also exploring how AI can help me test ideas earlier and track down bugs faster.</p>
             </> : <>
-              <p>Saya software engineer di <Company index={0} />. Saya membangun aplikasi web untuk bisnis di Indonesia, dengan fokus pada performa frontend dan fitur real-time.</p>
-              <p>Saya memulai karier sebagai full-stack engineer di <Company index={1} />. Di luar pekerjaan, saya mengerjakan proyek kecil untuk mencoba ide baru.</p>
+              <p>Saya seorang full-stack software engineer di <Company index={0} />. Sejak 2019, saya menerjemahkan proses bisnis yang kompleks menjadi aplikasi web yang mudah digunakan.</p>
+              <p>Saya mengoptimalkan performa aplikasi dan membangun fitur real-time agar tim di seluruh Indonesia bisa mengakses informasi lebih cepat dan melihat perubahan data tanpa memuat ulang halaman.</p>
+              <p>Saya juga mengeksplorasi penggunaan AI untuk menguji ide lebih awal dan menemukan penyebab bug lebih cepat.</p>
             </>}
           </div>
           <Socials lang={lang} />
